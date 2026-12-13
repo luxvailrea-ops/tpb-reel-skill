@@ -1,0 +1,83 @@
+{
+  "title": "Rahasia Nasi Padang",
+  "series": "",
+  "handle": "@YourHandle",
+  "character_sheets": {
+    "ILHAM": "man ~35, warm brown skin, short black hair, thin eyebrows, cream short-sleeve shirt, brown trousers, worried kind face.",
+    "AMAK": "woman ~60, warm brown skin, grey hair in a bun, patterned kebaya and brown selendang, calm knowing smile.",
+    "UDA": "man ~40, warm brown skin, short hair, green apron over white shirt, relaxed confident face.",
+    "KULI": "man ~40, tanned skin, worn cap, faded grey work shirt, sandals, tired gentle face."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "Dua warung padang, satu resep. Satu laris, satu sepi. Apa yang salah?",
+      "action": "two side-by-side Padang food stalls on a village street at dawn, one with a long queue, one empty, rumah gadang curved roof",
+      "framing": "wide establishing shot",
+      "characters": []
+    },
+    {
+      "id": 2,
+      "narration": "Kata orang, yang laris pakai penglaris. Ilham cuma ingin tahu apa yang kakaknya punya dan dia tidak.",
+      "action": "Ilham stands alone outside his empty stall, staring enviously at the busy stall next door",
+      "framing": "medium shot",
+      "characters": ["ILHAM"]
+    },
+    {
+      "id": 3,
+      "narration": "Malam-malam, Ilham meracik sambal baru. Tidur cuma tiga jam.",
+      "action": "Ilham at night grinding chili sambal in a small kitchen lit by one warm lamp, tired",
+      "framing": "medium close shot",
+      "characters": ["ILHAM"]
+    },
+    {
+      "id": 4,
+      "narration": "Dia berdiri di pinggir jalan, melambai ke setiap orang lewat. Ilham malu, tapi terus melambai.",
+      "action": "Ilham standing at the roadside waving awkwardly at passers-by, neighbours watching",
+      "framing": "wide shot",
+      "characters": ["ILHAM"]
+    },
+    {
+      "id": 5,
+      "narration": "Seminggu mereka bertukar warung. Antreannya ikut pindah, mengikuti Uda. Bukan tempatnya, bukan masakannya. Lalu apa?",
+      "action": "the queue of customers has moved to follow Uda, who now stands at Ilham's old stall",
+      "framing": "wide shot",
+      "characters": ["UDA"]
+    },
+    {
+      "id": 6,
+      "narration": "Ilham mengikuti seorang kuli pulang. Di gang sempit, tiga anak berlari menyambut ayahnya.",
+      "action": "a labourer walking into a narrow alley, three small children running to greet him",
+      "framing": "medium shot",
+      "characters": ["KULI"]
+    },
+    {
+      "id": 7,
+      "narration": "Kuli itu membuka nasi bungkusnya. Nasinya menggunung. Dia membaginya jadi empat. Tiga bagian besar untuk anak-anak.",
+      "action": "the labourer sitting on a mat opening a huge mound of rice, dividing it into four, three big shares for the children",
+      "framing": "close-up on the rice and hands",
+      "characters": ["KULI"]
+    },
+    {
+      "id": 8,
+      "narration": "Sebanyak itu cuma muat di centong kayu Amak. Dulu nasi bungkus harus lebih banyak, karena yang membungkus mungkin membawanya pulang untuk dibagi.",
+      "action": "flashback-feel: Amak smiling, serving rice with an old wooden scoop, extra generous portion",
+      "framing": "medium close shot",
+      "characters": ["AMAK"]
+    },
+    {
+      "id": 9,
+      "narration": "Subuh berikutnya, Ilham menurunkan centong kayu tua yang berdebu. Amak melihatnya, tersenyum.",
+      "action": "Ilham at dawn taking down a dusty old wooden rice scoop from the kitchen wall, Amak watching with a knowing smile",
+      "framing": "medium shot",
+      "characters": ["ILHAM", "AMAK"]
+    },
+    {
+      "id": 10,
+      "narration": "Pembeli tidak membaca papan nama. Mereka melihat centongnya. Menurutmu, inikah rahasia nasi bungkus padang yang selalu lebih banyak?",
+      "action": "two old wooden scoops hanging in the kitchen, a queue forming again, warm morning light",
+      "framing": "wide closing shot",
+      "characters": []
+    }
+  ]
+}
